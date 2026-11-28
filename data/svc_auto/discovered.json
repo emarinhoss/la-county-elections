@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-11-27T22:40:23.292881+00:00",
+ "checked_at": "2026-11-28T21:42:38.274089+00:00",
  "election_id": 4348,
  "pages_fetched": 40,
  "svc_links_on_county_pages": [
@@ -86,11 +86,11 @@
   "https://content.lavote.gov/docs/rrcc/svc/4338_final_svc_districts_v3.pdf",
   "https://content.lavote.gov/docs/rrcc/svc/4338_final_svc_precinct_public_v3.pdf",
   "https://content.lavote.gov/docs/rrcc/svc/4338_precinct_public_v3.pdf",
-  "https://content.lavote.gov/docs/rrcc/svc/4348_city_council.pdf",
-  "https://content.lavote.gov/docs/rrcc/svc/4348_community.pdf",
-  "https://content.lavote.gov/docs/rrcc/svc/4348_precinct_public.pdf",
-  "https://content.lavote.gov/docs/rrcc/svc/4348_svc_districts.pdf",
-  "https://content.lavote.gov/docs/rrcc/svc/4348_svc_precinct_public.pdf",
+  "https://content.lavote.gov/docs/rrcc/svc/4348_city_councilsv2.pdf",
+  "https://content.lavote.gov/docs/rrcc/svc/4348_communityv2.pdf",
+  "https://content.lavote.gov/docs/rrcc/svc/4348_final_svc_districts.pdf",
+  "https://content.lavote.gov/docs/rrcc/svc/4348_final_svc_precinct_public.pdf",
+  "https://content.lavote.gov/docs/rrcc/svc/4348_precinct_publicv2.pdf",
   "https://lavote.gov/docs/rrcc/svc/3752_final_community.pdf",
   "https://lavote.gov/docs/rrcc/svc/3752_final_precinct_zbc.pdf",
   "https://lavote.gov/docs/rrcc/svc/3752_final_svc_precinct_zbc.pdf",
@@ -626,30 +626,35 @@
    "content_length": "47173147",
    "last_modified": "Sat, 27 Jun 2026 03:48:47 GMT"
   },
-  "https://content.lavote.gov/docs/rrcc/svc/4348_city_council.pdf": {
+  "https://content.lavote.gov/docs/rrcc/svc/4348_city_councilsv2.pdf": {
    "content_type": "application/pdf",
-   "content_length": "1897373",
-   "last_modified": "Thu, 05 Nov 2026 00:03:41 GMT"
+   "content_length": "1912603",
+   "last_modified": "Sat, 28 Nov 2026 01:43:54 GMT"
   },
-  "https://content.lavote.gov/docs/rrcc/svc/4348_community.pdf": {
+  "https://content.lavote.gov/docs/rrcc/svc/4348_communityv2.pdf": {
    "content_type": "application/pdf",
-   "content_length": "1898736",
-   "last_modified": "Thu, 05 Nov 2026 00:03:35 GMT"
+   "content_length": "1902530",
+   "last_modified": "Sat, 28 Nov 2026 01:43:55 GMT"
   },
-  "https://content.lavote.gov/docs/rrcc/svc/4348_precinct_public.pdf": {
+  "https://content.lavote.gov/docs/rrcc/svc/4348_final_svc_districts.pdf": {
    "content_type": "application/pdf",
-   "content_length": "44308719",
-   "last_modified": "Thu, 05 Nov 2026 00:03:38 GMT"
+   "content_length": "18768768",
+   "last_modified": "Sat, 28 Nov 2026 01:43:51 GMT"
+  },
+  "https://content.lavote.gov/docs/rrcc/svc/4348_final_svc_precinct_public.pdf": {
+   "content_type": "application/pdf",
+   "content_length": "98474771",
+   "last_modified": "Sat, 28 Nov 2026 01:43:52 GMT"
+  },
+  "https://content.lavote.gov/docs/rrcc/svc/4348_precinct_publicv2.pdf": {
+   "content_type": "application/pdf",
+   "content_length": "44916114",
+   "last_modified": "Sat, 28 Nov 2026 01:43:56 GMT"
   },
   "https://content.lavote.gov/docs/rrcc/svc/4348_svc_countywide.pdf": {
    "content_type": "application/pdf",
    "content_length": "3458909",
    "last_modified": "Thu, 05 Nov 2026 00:03:36 GMT"
-  },
-  "https://content.lavote.gov/docs/rrcc/svc/4348_svc_districts.pdf": {
-   "content_type": "application/pdf",
-   "content_length": "25255497",
-   "last_modified": "Thu, 05 Nov 2026 00:03:37 GMT"
   },
   "https://content.lavote.gov/docs/rrcc/svc/4348_svc_precinct_public.pdf": {
    "content_type": "application/pdf",
@@ -746,7 +751,12 @@
   "https://content.lavote.gov/docs/rrcc/svc/4348_precinct_public.pdf": "2026-11-05T15:32:39.186148+00:00",
   "https://content.lavote.gov/docs/rrcc/svc/4348_svc_countywide.pdf": "2026-11-05T15:32:39.186148+00:00",
   "https://content.lavote.gov/docs/rrcc/svc/4348_svc_districts.pdf": "2026-11-05T15:32:39.186148+00:00",
-  "https://content.lavote.gov/docs/rrcc/svc/4348_svc_precinct_public.pdf": "2026-11-05T15:32:39.186148+00:00"
+  "https://content.lavote.gov/docs/rrcc/svc/4348_svc_precinct_public.pdf": "2026-11-05T15:32:39.186148+00:00",
+  "https://content.lavote.gov/docs/rrcc/svc/4348_city_councilsv2.pdf": "2026-11-28T21:42:38.274089+00:00",
+  "https://content.lavote.gov/docs/rrcc/svc/4348_communityv2.pdf": "2026-11-28T21:42:38.274089+00:00",
+  "https://content.lavote.gov/docs/rrcc/svc/4348_final_svc_districts.pdf": "2026-11-28T21:42:38.274089+00:00",
+  "https://content.lavote.gov/docs/rrcc/svc/4348_final_svc_precinct_public.pdf": "2026-11-28T21:42:38.274089+00:00",
+  "https://content.lavote.gov/docs/rrcc/svc/4348_precinct_publicv2.pdf": "2026-11-28T21:42:38.274089+00:00"
  },
  "started_now": []
 }
