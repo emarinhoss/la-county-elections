@@ -1,0 +1,9 @@
+{
+  "source_id": "rrcc_api_menu_groups",
+  "url": "https://results.lavote.gov/ElectionResults/GetMenuGroups?electionID=4348",
+  "fetched_at": "2026-12-11T00:24:57.779872+00:00",
+  "http_status": 200,
+  "content_type": "text/plain; charset=utf-8",
+  "bytes": 101493,
+  "sha256": "2c9003a70e77b35b435b28e3bc8925666d6b61676d1d710394446d7f7ab12fa7"
+}
