@@ -1,0 +1,9 @@
+{
+  "source_id": "rrcc_election_precincts_count",
+  "url": "https://services.arcgis.com/RmCCgQtiZLDCtblq/ArcGIS/rest/services/Registrar_Recorder_Precincts_Election/FeatureServer/0/query?where=1%3D1&returnCountOnly=true&f=json",
+  "fetched_at": "2026-12-14T00:50:35.410465+00:00",
+  "http_status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "bytes": 16,
+  "sha256": "f9dbec5e57045650edf44dcbc6b8ef4fa2764260301b4c402631c41ab3eb94ce"
+}
