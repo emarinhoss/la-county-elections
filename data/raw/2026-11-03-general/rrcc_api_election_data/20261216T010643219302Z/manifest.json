@@ -1,0 +1,9 @@
+{
+  "source_id": "rrcc_api_election_data",
+  "url": "https://results.lavote.gov/ElectionResults/GetElectionData?electionID=4348",
+  "fetched_at": "2026-12-16T01:06:43.219302+00:00",
+  "http_status": 200,
+  "content_type": "text/plain; charset=utf-8",
+  "bytes": 249592,
+  "sha256": "2f179ea718e74eb54d9c91607a2d354a1f22593fb49d0b23f69cd79626b21bbb"
+}
