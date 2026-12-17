@@ -1,0 +1,9 @@
+{
+  "source_id": "rrcc_services_directory",
+  "url": "https://services.arcgis.com/RmCCgQtiZLDCtblq/ArcGIS/rest/services?f=json",
+  "fetched_at": "2026-12-17T07:22:36.403987+00:00",
+  "http_status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "bytes": 747544,
+  "sha256": "7a0f50d2849740a8863962fde38f438f53f407628c4d8ffa61a9c7e431eaeefc"
+}
