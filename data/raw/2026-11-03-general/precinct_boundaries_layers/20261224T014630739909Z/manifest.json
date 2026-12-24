@@ -1,0 +1,9 @@
+{
+  "source_id": "precinct_boundaries_layers",
+  "url": "https://services.arcgis.com/RmCCgQtiZLDCtblq/ArcGIS/rest/services/Registrar_Recorder_Precincts/FeatureServer/layers?f=json",
+  "fetched_at": "2026-12-24T01:46:30.739909+00:00",
+  "http_status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "bytes": 28890,
+  "sha256": "0725dd731efd17ed3f32e58f55e17fcc98dc870cac3c0bdabf6c8e3d877bb0f6"
+}

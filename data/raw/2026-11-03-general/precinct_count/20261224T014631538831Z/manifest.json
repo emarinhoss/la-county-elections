@@ -1,0 +1,9 @@
+{
+  "source_id": "precinct_count",
+  "url": "https://services.arcgis.com/RmCCgQtiZLDCtblq/ArcGIS/rest/services/Registrar_Recorder_Precincts/FeatureServer/0/query?where=1%3D1&returnCountOnly=true&f=json",
+  "fetched_at": "2026-12-24T01:46:31.538831+00:00",
+  "http_status": 200,
+  "content_type": "application/json; charset=utf-8",
+  "bytes": 17,
+  "sha256": "92ec21e13106957f122fbc14ab2e83197ff33e974f3218a245d4db08dca3235e"
+}
